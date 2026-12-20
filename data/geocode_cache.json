@@ -1,7 +1,7 @@
 {
   "shufersal_756": {
-    "lat": 31.9497822,
-    "lng": 34.8420305,
+    "lat": 31.9531944,
+    "lng": 34.8419977,
     "location_precision": "exact"
   },
   "shufersal_374": {
@@ -70,8 +70,8 @@
     "location_precision": "exact"
   },
   "shufersal_272": {
-    "lat": 32.0737641,
-    "lng": 34.8086513,
+    "lat": 32.0760624,
+    "lng": 34.8089595,
     "location_precision": "exact"
   },
   "shufersal_271": {
@@ -90,8 +90,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_247": {
-    "lat": 31.9992877,
-    "lng": 34.7680557,
+    "lat": 31.9991831,
+    "lng": 34.7715952,
     "location_precision": "exact"
   },
   "shufersal_232": {
@@ -170,8 +170,8 @@
     "location_precision": "exact"
   },
   "shufersal_57": {
-    "lat": 32.1391374,
-    "lng": 34.8418795,
+    "lat": 32.1469589,
+    "lng": 34.845381,
     "location_precision": "exact"
   },
   "shufersal_50": {
@@ -185,8 +185,8 @@
     "location_precision": "exact"
   },
   "shufersal_42": {
-    "lat": 31.7705543,
-    "lng": 35.2006608,
+    "lat": 31.7738831,
+    "lng": 35.2004814,
     "location_precision": "exact"
   },
   "shufersal_40": {
@@ -200,7 +200,7 @@
     "location_precision": "exact"
   },
   "shufersal_38": {
-    "lat": 32.7686603,
+    "lat": 32.7687764,
     "lng": 35.0036201,
     "location_precision": "exact"
   },
@@ -210,8 +210,8 @@
     "location_precision": "exact"
   },
   "shufersal_34": {
-    "lat": 32.1445961,
-    "lng": 34.8379308,
+    "lat": 32.1478277,
+    "lng": 34.8393234,
     "location_precision": "exact"
   },
   "shufersal_33": {
@@ -250,8 +250,8 @@
     "location_precision": "exact"
   },
   "shufersal_20": {
-    "lat": 31.8994803,
-    "lng": 34.8099946,
+    "lat": 31.8992536,
+    "lng": 34.8100736,
     "location_precision": "exact"
   },
   "shufersal_19": {
@@ -290,8 +290,8 @@
     "location_precision": "exact"
   },
   "shufersal_2": {
-    "lat": 31.7765764,
-    "lng": 35.219777,
+    "lat": 31.7776612,
+    "lng": 35.2217839,
     "location_precision": "exact"
   },
   "shufersal_1": {
@@ -330,8 +330,8 @@
     "location_precision": "exact"
   },
   "shufersal_15": {
-    "lat": 32.0817963,
-    "lng": 34.8835091,
+    "lat": 32.0953397,
+    "lng": 34.8799953,
     "location_precision": "exact"
   },
   "shufersal_12": {
@@ -365,8 +365,8 @@
     "location_precision": "exact"
   },
   "shufersal_771": {
-    "lat": 32.0833632,
-    "lng": 34.8405934,
+    "lat": 32.0838597,
+    "lng": 34.8403436,
     "location_precision": "exact"
   },
   "shufersal_753": {
@@ -375,8 +375,8 @@
     "location_precision": "exact"
   },
   "shufersal_734": {
-    "lat": 32.8044159,
-    "lng": 34.9983498,
+    "lat": 32.8044288,
+    "lng": 34.9985014,
     "location_precision": "exact"
   },
   "shufersal_789": {
@@ -390,8 +390,8 @@
     "location_precision": "exact"
   },
   "shufersal_790": {
-    "lat": 31.9286248,
-    "lng": 34.8486655,
+    "lat": 31.9319396,
+    "lng": 34.8505622,
     "location_precision": "exact"
   },
   "shufersal_396": {
@@ -425,8 +425,8 @@
     "location_precision": "exact"
   },
   "shufersal_339": {
-    "lat": 32.7888029,
-    "lng": 35.5369305,
+    "lat": 32.7888842,
+    "lng": 35.5354068,
     "location_precision": "exact"
   },
   "shufersal_320": {
@@ -445,8 +445,8 @@
     "location_precision": "exact"
   },
   "shufersal_290": {
-    "lat": 32.0741246,
-    "lng": 34.8598856,
+    "lat": 32.0773105,
+    "lng": 34.8601818,
     "location_precision": "exact"
   },
   "shufersal_282": {
@@ -460,8 +460,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_267": {
-    "lat": 32.9934067,
-    "lng": 35.6921873,
+    "lat": 32.986544,
+    "lng": 35.7048154,
     "location_precision": "exact"
   },
   "shufersal_260": {
@@ -485,8 +485,8 @@
     "location_precision": "exact"
   },
   "shufersal_248": {
-    "lat": 31.2653531,
-    "lng": 34.7647454,
+    "lat": 31.2692254,
+    "lng": 34.7584538,
     "location_precision": "exact"
   },
   "shufersal_245": {
@@ -520,13 +520,13 @@
     "location_precision": "exact"
   },
   "shufersal_222": {
-    "lat": 31.281495,
-    "lng": 34.7992019,
+    "lat": 31.2784922,
+    "lng": 34.7990774,
     "location_precision": "exact"
   },
   "shufersal_215": {
-    "lat": 32.4909434,
-    "lng": 35.4988585,
+    "lat": 32.4900501,
+    "lng": 35.5023732,
     "location_precision": "exact"
   },
   "shufersal_209": {
@@ -535,13 +535,13 @@
     "location_precision": "exact"
   },
   "shufersal_208": {
-    "lat": 29.5637886,
-    "lng": 34.9454043,
+    "lat": 29.5618987,
+    "lng": 34.9463036,
     "location_precision": "exact"
   },
   "shufersal_199": {
-    "lat": 32.0316867,
-    "lng": 34.7440055,
+    "lat": 32.0153975,
+    "lng": 34.7435246,
     "location_precision": "exact"
   },
   "shufersal_190": {
@@ -575,13 +575,13 @@
     "location_precision": "city_fallback"
   },
   "shufersal_181": {
-    "lat": 31.6672275,
-    "lng": 34.5844695,
+    "lat": 31.665132,
+    "lng": 34.5842234,
     "location_precision": "exact"
   },
   "shufersal_180": {
-    "lat": 32.8354286,
-    "lng": 35.0843405,
+    "lat": 32.8354209,
+    "lng": 35.0841886,
     "location_precision": "exact"
   },
   "shufersal_177": {
@@ -595,8 +595,8 @@
     "location_precision": "exact"
   },
   "shufersal_173": {
-    "lat": 32.3222314,
-    "lng": 34.9359749,
+    "lat": 32.322174,
+    "lng": 34.9359635,
     "location_precision": "exact"
   },
   "shufersal_163": {
@@ -610,8 +610,8 @@
     "location_precision": "exact"
   },
   "shufersal_153": {
-    "lat": 31.3176828,
-    "lng": 34.6267558,
+    "lat": 31.3183817,
+    "lng": 34.620984,
     "location_precision": "exact"
   },
   "shufersal_152": {
@@ -630,8 +630,8 @@
     "location_precision": "exact"
   },
   "shufersal_142": {
-    "lat": 32.5711494,
-    "lng": 34.9540335,
+    "lat": 32.5695728,
+    "lng": 34.9540712,
     "location_precision": "exact"
   },
   "shufersal_141": {
@@ -650,8 +650,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_122": {
-    "lat": 31.8194955,
-    "lng": 34.6947144,
+    "lat": 31.8188499,
+    "lng": 34.6915686,
     "location_precision": "exact"
   },
   "shufersal_118": {
@@ -660,8 +660,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_114": {
-    "lat": 31.7311843,
-    "lng": 35.1887319,
+    "lat": 31.7346212,
+    "lng": 35.1815988,
     "location_precision": "exact"
   },
   "shufersal_113": {
@@ -670,8 +670,8 @@
     "location_precision": "exact"
   },
   "shufersal_110": {
-    "lat": 31.2288211,
-    "lng": 34.8223661,
+    "lat": 31.2274173,
+    "lng": 34.8219217,
     "location_precision": "exact"
   },
   "shufersal_105": {
@@ -720,8 +720,8 @@
     "location_precision": "exact"
   },
   "shufersal_77": {
-    "lat": 32.4619939,
-    "lng": 35.0454678,
+    "lat": 32.4683365,
+    "lng": 35.0387854,
     "location_precision": "exact"
   },
   "shufersal_76": {
@@ -750,8 +750,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_14": {
-    "lat": 31.6761347,
-    "lng": 34.5770926,
+    "lat": 31.6849873,
+    "lng": 34.5739095,
     "location_precision": "exact"
   },
   "shufersal_250": {
@@ -780,8 +780,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_781": {
-    "lat": 32.0869208,
-    "lng": 34.7749071,
+    "lat": 32.0856731,
+    "lng": 34.7745875,
     "location_precision": "exact"
   },
   "shufersal_776": {
@@ -790,8 +790,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_764": {
-    "lat": 31.8061849,
-    "lng": 34.661722,
+    "lat": 31.8067578,
+    "lng": 34.6609861,
     "location_precision": "exact"
   },
   "shufersal_763": {
@@ -890,8 +890,8 @@
     "location_precision": "exact"
   },
   "shufersal_677": {
-    "lat": 32.1575114,
-    "lng": 34.8423464,
+    "lat": 32.15843,
+    "lng": 34.8423705,
     "location_precision": "exact"
   },
   "shufersal_676": {
@@ -925,8 +925,8 @@
     "location_precision": "exact"
   },
   "shufersal_668": {
-    "lat": 32.3017167,
-    "lng": 34.8696533,
+    "lat": 32.3009192,
+    "lng": 34.871519,
     "location_precision": "exact"
   },
   "shufersal_667": {
@@ -980,8 +980,8 @@
     "location_precision": "exact"
   },
   "shufersal_654": {
-    "lat": 32.1073706,
-    "lng": 34.8732413,
+    "lat": 32.1077104,
+    "lng": 34.8742005,
     "location_precision": "exact"
   },
   "shufersal_653": {
@@ -1010,8 +1010,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_643": {
-    "lat": 32.0824292,
-    "lng": 34.90268,
+    "lat": 32.0697706,
+    "lng": 34.860348,
     "location_precision": "exact"
   },
   "shufersal_642": {
@@ -1140,8 +1140,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_256": {
-    "lat": 31.9217122,
-    "lng": 34.7905948,
+    "lat": 31.921894,
+    "lng": 34.7931216,
     "location_precision": "exact"
   },
   "shufersal_242": {
@@ -1160,8 +1160,8 @@
     "location_precision": "exact"
   },
   "shufersal_172": {
-    "lat": 31.954329,
-    "lng": 34.8419429,
+    "lat": 31.9543491,
+    "lng": 34.8421401,
     "location_precision": "exact"
   },
   "shufersal_112": {
@@ -1185,18 +1185,18 @@
     "location_precision": "exact"
   },
   "shufersal_507": {
-    "lat": 31.8633272,
-    "lng": 34.7260531,
+    "lat": 31.8603542,
+    "lng": 34.7227548,
     "location_precision": "exact"
   },
   "shufersal_198": {
-    "lat": 32.3128658,
-    "lng": 34.8702555,
+    "lat": 32.3174986,
+    "lng": 34.8719416,
     "location_precision": "exact"
   },
   "shufersal_145": {
-    "lat": 31.4183409,
-    "lng": 34.5956218,
+    "lat": 31.4173779,
+    "lng": 34.5917801,
     "location_precision": "exact"
   },
   "shufersal_252": {
@@ -1205,8 +1205,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_233": {
-    "lat": 31.2308219,
-    "lng": 34.8190334,
+    "lat": 31.23042,
+    "lng": 34.8207724,
     "location_precision": "exact"
   },
   "shufersal_482": {
@@ -1245,8 +1245,8 @@
     "location_precision": "exact"
   },
   "shufersal_609": {
-    "lat": 32.0518824,
-    "lng": 34.9535361,
+    "lat": 32.0514995,
+    "lng": 34.9535397,
     "location_precision": "exact"
   },
   "shufersal_608": {
@@ -1295,8 +1295,8 @@
     "location_precision": "exact"
   },
   "shufersal_234": {
-    "lat": 31.7316419,
-    "lng": 34.993584,
+    "lat": 31.7091384,
+    "lng": 35.0020035,
     "location_precision": "exact"
   },
   "shufersal_219": {
@@ -1320,8 +1320,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_73": {
-    "lat": 31.7995592,
-    "lng": 34.6613061,
+    "lat": 31.7996494,
+    "lng": 34.6613834,
     "location_precision": "exact"
   },
   "shufersal_62": {
@@ -1330,8 +1330,8 @@
     "location_precision": "exact"
   },
   "shufersal_846": {
-    "lat": 32.4941531,
-    "lng": 34.9207024,
+    "lat": 32.5014005,
+    "lng": 34.9212059,
     "location_precision": "exact"
   },
   "shufersal_845": {
@@ -1370,8 +1370,8 @@
     "location_precision": "exact"
   },
   "shufersal_744": {
-    "lat": 31.64838,
-    "lng": 34.5626537,
+    "lat": 31.6474303,
+    "lng": 34.5610887,
     "location_precision": "exact"
   },
   "shufersal_743": {
@@ -1380,13 +1380,13 @@
     "location_precision": "exact"
   },
   "shufersal_741": {
-    "lat": 32.0642717,
-    "lng": 34.8616123,
+    "lat": 32.0642488,
+    "lng": 34.8614643,
     "location_precision": "exact"
   },
   "shufersal_599": {
-    "lat": 32.0626264,
-    "lng": 34.8113282,
+    "lat": 32.0599179,
+    "lng": 34.8116962,
     "location_precision": "exact"
   },
   "shufersal_598": {
@@ -1405,8 +1405,8 @@
     "location_precision": "exact"
   },
   "shufersal_579": {
-    "lat": 32.0490946,
-    "lng": 34.8749686,
+    "lat": 32.0420092,
+    "lng": 34.8824217,
     "location_precision": "exact"
   },
   "shufersal_511": {
@@ -1415,8 +1415,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_479": {
-    "lat": 32.1811768,
-    "lng": 34.8735801,
+    "lat": 32.1845239,
+    "lng": 34.8746894,
     "location_precision": "exact"
   },
   "shufersal_478": {
@@ -1445,8 +1445,8 @@
     "location_precision": "exact"
   },
   "shufersal_394": {
-    "lat": 32.1818965,
-    "lng": 34.919509,
+    "lat": 32.174654,
+    "lng": 34.9172181,
     "location_precision": "exact"
   },
   "shufersal_393": {
@@ -1460,13 +1460,13 @@
     "location_precision": "exact"
   },
   "shufersal_390": {
-    "lat": 32.1011984,
-    "lng": 34.882038,
+    "lat": 32.0989006,
+    "lng": 34.8801876,
     "location_precision": "exact"
   },
   "shufersal_388": {
-    "lat": 32.767255,
-    "lng": 35.013141,
+    "lat": 32.7679277,
+    "lng": 35.013259,
     "location_precision": "exact"
   },
   "shufersal_385": {
@@ -1500,13 +1500,13 @@
     "location_precision": "exact"
   },
   "shufersal_376": {
-    "lat": 32.181425,
-    "lng": 34.8634378,
+    "lat": 32.1778505,
+    "lng": 34.8623054,
     "location_precision": "exact"
   },
   "shufersal_375": {
-    "lat": 32.1818965,
-    "lng": 34.919509,
+    "lat": 32.174654,
+    "lng": 34.9172181,
     "location_precision": "exact"
   },
   "shufersal_372": {
@@ -1640,8 +1640,8 @@
     "location_precision": "exact"
   },
   "shufersal_186": {
-    "lat": 32.8131166,
-    "lng": 34.9787447,
+    "lat": 32.8159673,
+    "lng": 34.9777157,
     "location_precision": "exact"
   },
   "shufersal_179": {
@@ -1755,8 +1755,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_251": {
-    "lat": 32.6087957,
-    "lng": 35.2971383,
+    "lat": 32.6099448,
+    "lng": 35.2945674,
     "location_precision": "exact"
   },
   "shufersal_244": {
@@ -1825,13 +1825,13 @@
     "location_precision": "exact"
   },
   "shufersal_124": {
-    "lat": 32.0077766,
-    "lng": 34.7455516,
+    "lat": 32.012373,
+    "lng": 34.7487483,
     "location_precision": "exact"
   },
   "shufersal_121": {
-    "lat": 33.0054271,
-    "lng": 35.0982152,
+    "lat": 33.0018976,
+    "lng": 35.0973758,
     "location_precision": "exact"
   },
   "shufersal_106": {
@@ -1850,8 +1850,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_13": {
-    "lat": 31.7515611,
-    "lng": 34.9877604,
+    "lat": 31.7498573,
+    "lng": 34.9868001,
     "location_precision": "exact"
   },
   "shufersal_139": {
@@ -2400,8 +2400,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_284": {
-    "lat": 32.257392,
-    "lng": 34.920973,
+    "lat": 32.2506028,
+    "lng": 34.9184839,
     "location_precision": "exact"
   },
   "shufersal_109": {
@@ -2410,8 +2410,8 @@
     "location_precision": "exact"
   },
   "shufersal_102": {
-    "lat": 32.3040731,
-    "lng": 34.9033231,
+    "lat": 32.3036986,
+    "lng": 34.9055847,
     "location_precision": "exact"
   },
   "shufersal_93": {
@@ -2455,8 +2455,8 @@
     "location_precision": "exact"
   },
   "shufersal_623": {
-    "lat": 32.0295698,
-    "lng": 34.8791227,
+    "lat": 32.030987,
+    "lng": 34.878098,
     "location_precision": "exact"
   },
   "shufersal_489": {
@@ -2470,8 +2470,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_400": {
-    "lat": 32.089956,
-    "lng": 34.949032,
+    "lat": 32.088442,
+    "lng": 34.951297,
     "location_precision": "exact"
   },
   "shufersal_84": {
@@ -2480,8 +2480,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_315": {
-    "lat": 32.2723633,
-    "lng": 34.8725436,
+    "lat": 32.2808121,
+    "lng": 34.8754607,
     "location_precision": "exact"
   },
   "shufersal_283": {
@@ -2490,8 +2490,8 @@
     "location_precision": "city_fallback"
   },
   "shufersal_205": {
-    "lat": 32.0258229,
-    "lng": 34.8988321,
+    "lat": 32.0258408,
+    "lng": 34.898708,
     "location_precision": "exact"
   },
   "shufersal_134": {
@@ -2585,8 +2585,8 @@
     "location_precision": "exact"
   },
   "shufersal_510": {
-    "lat": 31.9462929,
-    "lng": 34.8297603,
+    "lat": 31.948169,
+    "lng": 34.8304897,
     "location_precision": "exact"
   }
 }
